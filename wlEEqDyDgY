@@ -1,0 +1,16 @@
+```python
+import random
+
+animals = ['dog', 'cat', 'elephant', 'lion', 'zebra']
+num_animals = random.randint(5, 10)
+
+selected_animals = random.sample(animals, num_animals)
+
+for animal in selected_animals:
+    print(animal)
+
+if 'lion' in selected_animals:
+    print("There is a lion in the selected animals!")
+else:
+    print("No lion in the selected animals")
+```
